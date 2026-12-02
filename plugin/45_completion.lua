@@ -6,7 +6,11 @@ Config.now_if_args(function()
       ['<Tab>'] = { 'select_next', 'fallback' },
       ['<S-Tab>'] = { 'select_prev', 'fallback' },
       ['<CR>'] = { 'accept', 'fallback' },
+      ['<Up>'] = false,
+      ['<Down>'] = false,
     },
+    -- 'mini.cmdline' drives the builtin cmdline menu; blink's cmdline <Tab> conflicts with it
+    cmdline = { enabled = false },
     completion = {
       list = { selection = { preselect = false } },
       ghost_text = { enabled = true },
